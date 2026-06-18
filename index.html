@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0A0A">
+<title>Sparsa Ink — Tattoo studio · Almada</title>
+<meta name="description" content="Estúdio de tatuagem em Almada. Traço autoral, higiene impecável, marcação por consulta. Rua Garcia de Orta 26D.">
+
+<meta property="og:title" content="Sparsa Ink — Almada">
+<meta property="og:description" content="Tattoo studio in Almada. Traço autoral, marcação por consulta. 4,8★ no Google.">
+<meta property="og:type" content="business.business">
+<meta property="og:locale" content="pt_PT">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TattooParlor",
+  "name":"Sparsa Ink Tattoo",
+  "image":"https://images.unsplash.com/photo-1565058379802-bbe93b2f703a",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Rua Garcia de Orta, 26D, Loja 45B",
+    "addressLocality":"Almada",
+    "postalCode":"2800-698",
+    "addressCountry":"PT"
+  },
+  "telephone":"+351925018963",
+  "priceRange":"€€",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"61"}
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Crimson+Pro:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --negro:#0A0A0A;
+  --negro-soft:#141414;
+  --branco:#FAFAFA;
+  --off-white:#F2EFE9;
+  --tinta:#4A4A48;
+  --sangue:#B71D24;
+  --sangue-dark:#8E1219;
+  --grey-12:#1E1E1E;
+  --grey-24:#3A3A3A;
+  --grey-60:#9A9A9A;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Bricolage Grotesque',-apple-system,sans-serif;
+  font-variation-settings:"opsz" 14,"wdth" 100,"wght" 400;
+  background:var(--branco);
+  color:var(--negro);
+  line-height:1.55;
+  font-size:17px;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+.bricolage{font-family:'Bricolage Grotesque',sans-serif}
+.serif{font-family:'Crimson Pro',Georgia,serif}
+.mono{font-family:'JetBrains Mono',monospace}
+
+h1.display{
+  font-family:'Bricolage Grotesque';
+  font-variation-settings:"opsz" 96,"wdth" 85,"wght" 700;
+  font-size:clamp(72px,18vw,200px);
+  line-height:.88;
+  letter-spacing:-.025em;
+}
+h2.section-title{
+  font-family:'Bricolage Grotesque';
+  font-variation-settings:"opsz" 80,"wdth" 90,"wght" 600;
+  font-size:clamp(36px,7vw,80px);
+  line-height:.95;
+  letter-spacing:-.02em;
+}
+h2.serif-title{
+  font-family:'Crimson Pro',serif;
+  font-style:italic;font-weight:400;
+  font-size:clamp(40px,7vw,72px);
+  line-height:1;
+  letter-spacing:-.015em;
+}
+
+.eyebrow{
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;
+}
+
+.page-num{
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;letter-spacing:.15em;
+  color:var(--grey-60);
+}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+@media(max-width:640px){section{padding:64px 0}}
+
+/* NAV */
+nav.top{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(250,250,250,.95);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  padding:14px 24px;
+  border-bottom:1px solid rgba(10,10,10,.08);
+}
+nav.top .row{display:flex;justify-content:space-between;align-items:center;max-width:1240px;margin:0 auto}
+nav.top .brand{
+  font-family:'Bricolage Grotesque';
+  font-variation-settings:"opsz" 20,"wdth" 85,"wght" 700;
+  font-size:22px;letter-spacing:-.01em;
+  display:flex;align-items:center;gap:6px;
+}
+nav.top .brand .dot{
+  width:8px;height:8px;background:var(--sangue);border-radius:50%;
+}
+nav.top .links{display:flex;gap:24px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;font-family:'JetBrains Mono'}
+nav.top .links a{opacity:.65;transition:opacity .2s,color .2s}
+nav.top .links a:hover{opacity:1;color:var(--sangue)}
+@media(max-width:760px){nav.top .links{display:none}}
+
+/* HERO */
+.hero{
+  min-height:100svh;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:120px 24px 80px;
+  position:relative;overflow:hidden;
+  background:var(--branco);
+}
+.hero .inner{max-width:1240px;margin:0 auto;width:100%;position:relative;z-index:1}
+.hero .top-row{
+  display:flex;justify-content:space-between;align-items:flex-end;
+  margin-bottom:36px;flex-wrap:wrap;gap:16px;
+}
+.hero .issue{
+  font-family:'JetBrains Mono';
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+}
+.hero .issue .red{color:var(--sangue)}
+.hero .rating-link{
+  display:inline-flex;align-items:center;gap:10px;
+  border-bottom:1px solid transparent;transition:border-color .2s;
+}
+.hero .rating-link:hover{border-color:var(--sangue)}
+.hero .stars{color:var(--negro);letter-spacing:.08em;font-size:14px}
+.hero .rating-text{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.15em;opacity:.75}
+
+.hero h1{margin-bottom:32px}
+.hero h1 .red{color:var(--sangue)}
+.hero h1 .italic{font-family:'Crimson Pro';font-style:italic;font-weight:400;letter-spacing:-.01em}
+
+.hero .bottom-row{
+  display:grid;grid-template-columns:2fr 1fr;gap:48px;align-items:flex-end;
+}
+@media(max-width:760px){.hero .bottom-row{grid-template-columns:1fr}}
+.hero .lead{
+  font-family:'Crimson Pro';font-style:italic;font-weight:400;
+  font-size:clamp(20px,2.4vw,26px);
+  line-height:1.4;
+  max-width:560px;
+  color:var(--negro);
+}
+.hero .actions{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+
+/* BOTÕES */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:18px 28px;
+  font-family:'JetBrains Mono';
+  font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;
+  border:0;background:var(--negro);color:var(--branco);
+  transition:transform .15s,background .2s;
+  border-radius:0;cursor:pointer;
+}
+.btn:hover{background:var(--sangue);transform:translateY(-1px)}
+.btn.outline{background:transparent;color:var(--negro);border:1.5px solid var(--negro)}
+.btn.outline:hover{background:var(--negro);color:var(--branco)}
+.btn.red{background:var(--sangue)}
+.btn.red:hover{background:var(--sangue-dark)}
+.btn.wa{background:#25D366;color:#000}
+.btn.wa:hover{background:#1FB855;color:#fff}
+.btn svg{width:16px;height:16px}
+
+/* PORTFOLIO */
+.portfolio{background:var(--negro);color:var(--branco);padding:96px 0}
+.portfolio .head{
+  padding:0 24px;
+  display:flex;justify-content:space-between;align-items:flex-end;
+  margin-bottom:48px;flex-wrap:wrap;gap:24px;
+}
+.portfolio .head .left h2{color:var(--branco)}
+.portfolio .head .left .eyebrow{color:var(--sangue);margin-bottom:14px;display:block}
+.portfolio .head .right{
+  font-family:'Crimson Pro';font-style:italic;font-size:18px;
+  max-width:380px;line-height:1.5;color:var(--grey-60);
+}
+
+.portfolio-grid{
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  gap:2px;
+  padding:0 24px;
+}
+.portfolio-grid .item{
+  position:relative;overflow:hidden;background:var(--negro-soft);
+  aspect-ratio:1/1;
+}
+.portfolio-grid .item img{
+  width:100%;height:100%;object-fit:cover;
+  filter:grayscale(1) contrast(1.1);
+  transition:filter .4s,transform .5s;
+}
+.portfolio-grid .item:hover img{filter:none;transform:scale(1.04)}
+.portfolio-grid .item .meta{
+  position:absolute;bottom:12px;left:12px;
+  font-family:'JetBrains Mono';
+  font-size:10px;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--branco);
+  background:rgba(0,0,0,.65);
+  padding:4px 10px;
+}
+.portfolio-grid .item:nth-child(1){grid-column:span 5;aspect-ratio:5/6}
+.portfolio-grid .item:nth-child(2){grid-column:span 4;aspect-ratio:4/4}
+.portfolio-grid .item:nth-child(3){grid-column:span 3;aspect-ratio:3/4}
+.portfolio-grid .item:nth-child(4){grid-column:span 3;aspect-ratio:3/4}
+.portfolio-grid .item:nth-child(5){grid-column:span 4;aspect-ratio:4/4}
+.portfolio-grid .item:nth-child(6){grid-column:span 5;aspect-ratio:5/4}
+@media(max-width:760px){
+  .portfolio-grid{grid-template-columns:repeat(2,1fr)}
+  .portfolio-grid .item{grid-column:span 1!important;aspect-ratio:1/1!important}
+}
+
+/* MANIFESTO */
+.manifesto{
+  background:var(--off-white);
+  padding:120px 24px;
+}
+.manifesto .inner{max-width:920px;margin:0 auto}
+.manifesto .label{
+  font-family:'JetBrains Mono';
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--sangue);
+  margin-bottom:24px;
+}
+.manifesto blockquote{
+  font-family:'Crimson Pro';font-style:italic;font-weight:400;
+  font-size:clamp(28px,4.5vw,48px);
+  line-height:1.25;
+  color:var(--negro);
+  letter-spacing:-.015em;
+}
+.manifesto blockquote .red{color:var(--sangue);font-style:normal;font-family:'Bricolage Grotesque';font-variation-settings:"wght" 700;font-weight:700}
+.manifesto cite{
+  display:block;margin-top:36px;font-style:normal;
+  font-family:'JetBrains Mono';
+  font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--grey-60);
+}
+.manifesto cite::before{content:'— ';color:var(--sangue)}
+
+/* BOOKING PROCESS */
+.process{padding:96px 24px;background:var(--branco)}
+.process .head{margin-bottom:64px;max-width:780px}
+.process .head .eyebrow{color:var(--sangue);margin-bottom:14px;display:block}
+.process .head p{
+  margin-top:20px;
+  font-family:'Crimson Pro';font-style:italic;
+  font-size:20px;line-height:1.5;color:var(--tinta);
+}
+.steps{display:flex;flex-direction:column}
+.step{
+  display:grid;grid-template-columns:120px 1fr 1fr;gap:32px;
+  padding:48px 0;
+  border-top:1px solid rgba(10,10,10,.12);
+}
+.step:last-child{border-bottom:1px solid rgba(10,10,10,.12)}
+@media(max-width:760px){.step{grid-template-columns:80px 1fr;gap:20px}.step .desc{grid-column:2}}
+.step .num{
+  font-family:'Bricolage Grotesque';
+  font-variation-settings:"opsz" 96,"wdth" 85,"wght" 700;
+  font-size:80px;line-height:1;
+  color:var(--sangue);
+}
+.step .title h3{
+  font-family:'Bricolage Grotesque';
+  font-variation-settings:"opsz" 40,"wdth" 95,"wght" 600;
+  font-size:28px;line-height:1.1;
+  letter-spacing:-.01em;
+  margin-bottom:8px;
+}
+.step .title .label{
+  font-family:'JetBrains Mono';
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--grey-60);
+}
+.step .desc{font-size:16px;line-height:1.6;color:var(--tinta)}
+@media(max-width:760px){.step .title{grid-column:2}.step .num{font-size:60px}}
+
+/* AFTERCARE / HIGIENE */
+.aftercare{
+  background:var(--negro);color:var(--branco);
+  padding:96px 24px;
+}
+.aftercare .inner{
+  display:grid;grid-template-columns:1fr 1fr;gap:64px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:760px){.aftercare .inner{grid-template-columns:1fr}}
+.aftercare h2{color:var(--branco)}
+.aftercare .col-text .label{
+  font-family:'JetBrains Mono';
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--sangue);margin-bottom:14px;
+}
+.aftercare .col-text .quote{
+  font-family:'Crimson Pro';font-style:italic;
+  font-size:18px;line-height:1.6;
+  color:var(--grey-60);
+  margin-top:24px;
+}
+.aftercare ul{list-style:none;margin-top:20px}
+.aftercare li{
+  padding:14px 0;border-bottom:1px solid rgba(250,250,250,.1);
+  display:flex;gap:14px;align-items:flex-start;
+  font-size:16px;line-height:1.5;
+}
+.aftercare li::before{
+  content:'';
+  flex-shrink:0;
+  width:8px;height:8px;background:var(--sangue);
+  border-radius:50%;
+  margin-top:8px;
+}
+.aftercare .check h3{
+  font-family:'Bricolage Grotesque';
+  font-variation-settings:"opsz" 24,"wght" 600;
+  font-size:20px;margin-bottom:10px;
+}
+
+/* TESTEMUNHOS */
+.vozes{padding:96px 24px;background:var(--branco)}
+.vozes .head{margin-bottom:48px;text-align:center}
+.vozes .head .eyebrow{color:var(--sangue);margin-bottom:14px;display:block}
+.vozes-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:32px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:900px){.vozes-grid{grid-template-columns:1fr}}
+.voz{
+  border-top:2px solid var(--negro);
+  padding:24px 0;
+}
+.voz .stars{
+  color:var(--sangue);font-size:14px;letter-spacing:.1em;
+  margin-bottom:14px;
+}
+.voz p{
+  font-family:'Crimson Pro';font-style:italic;
+  font-size:18px;line-height:1.5;
+  color:var(--negro);
+  margin-bottom:18px;
+}
+.voz cite{
+  font-family:'JetBrains Mono';font-style:normal;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--grey-60);
+}
+.voz cite a{border-bottom:1px solid transparent;transition:border-color .2s}
+.voz cite a:hover{border-color:var(--sangue);color:var(--sangue)}
+
+/* ONDE */
+.onde{background:var(--off-white);padding:96px 24px}
+.onde .head{margin-bottom:48px}
+.onde .head .eyebrow{color:var(--sangue);margin-bottom:14px;display:block}
+.onde-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:48px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:760px){.onde-grid{grid-template-columns:1fr}}
+.onde-card .label{
+  font-family:'JetBrains Mono';
+  font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;
+  color:var(--sangue);
+  margin-bottom:14px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--sangue);
+}
+.onde-card .val{font-size:16px;line-height:1.6}
+.onde-card .val a{border-bottom:1px solid rgba(10,10,10,.2);transition:border-color .2s,color .2s}
+.onde-card .val a:hover{border-color:var(--sangue);color:var(--sangue)}
+.onde-card .val .small{display:block;margin-top:8px;font-size:13px;color:var(--tinta)}
+.onde .final{
+  margin-top:64px;
+  display:flex;gap:12px;justify-content:center;flex-wrap:wrap;
+}
+
+/* FOOTER */
+footer{
+  background:var(--negro);color:var(--branco);padding:48px 24px 32px;text-align:center;
+}
+footer .brand-foot{
+  font-family:'Bricolage Grotesque';
+  font-variation-settings:"opsz" 24,"wdth" 85,"wght" 700;
+  font-size:24px;
+  display:inline-flex;align-items:center;gap:6px;
+  margin-bottom:8px;
+}
+footer .brand-foot .dot{width:8px;height:8px;background:var(--sangue);border-radius:50%}
+footer .meta{opacity:.6;font-size:13px;font-family:'JetBrains Mono';letter-spacing:.1em}
+footer .links{
+  margin-top:24px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;
+  font-family:'JetBrains Mono';
+  font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;
+}
+footer .links a{opacity:.7;transition:opacity .2s,color .2s}
+footer .links a:hover{opacity:1;color:var(--sangue)}
+footer .credit{margin-top:24px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;opacity:.45;font-family:'JetBrains Mono'}
+footer .credit a{border-bottom:1px solid rgba(250,250,250,.2)}
+
+/* WHATSAPP */
+.wa-float{
+  position:fixed;bottom:24px;right:24px;
+  width:60px;height:60px;background:#25D366;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 24px rgba(37,211,102,.4);z-index:60;
+  animation:pulse 2.4s ease-in-out infinite;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@keyframes pulse{0%,100%{box-shadow:0 8px 24px rgba(37,211,102,.4),0 0 0 0 rgba(37,211,102,.4)}50%{box-shadow:0 8px 24px rgba(37,211,102,.4),0 0 0 16px rgba(37,211,102,0)}}
+@media(prefers-reduced-motion:reduce){.wa-float{animation:none}}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="row">
+    <a class="brand" href="#top"><span class="dot"></span>SPARSA·INK</a>
+    <div class="links">
+      <a href="#portfolio">Trabalho</a>
+      <a href="#process">Marcação</a>
+      <a href="#aftercare">Cuidados</a>
+      <a href="#onde">Onde</a>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<section class="hero">
+  <div class="inner">
+    <div class="top-row">
+      <div class="issue">
+        <div>SPARSA INK · TATTOO STUDIO</div>
+        <div><span class="red">●</span> Almada · est. 2018</div>
+      </div>
+      <a class="rating-link" href="https://www.google.com/maps/place/Sparsa+Ink+Tattoo/" target="_blank" rel="noopener">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4.8 · 61 reviews</span>
+      </a>
+    </div>
+
+    <h1 class="display">Tinta<br>que <span class="italic">dura</span><br><span class="red">para sempre</span>.</h1>
+
+    <div class="bottom-row">
+      <p class="lead">Estúdio de tatuagem em Almada. Traço autoral, higiene impecável, marcação por consulta. Cada peça é desenhada para a pele que a vai usar.</p>
+      <div class="actions">
+        <a class="btn wa" href="https://wa.me/351925018963?text=Ol%C3%A1!%20Queria%20marcar%20uma%20consulta%3A%0A%0A-%20Ideia%2Freferencia%3A%20___%0A-%20Tamanho%20aproximado%3A%20___%20cm%0A-%20Zona%20do%20corpo%3A%20___%0A-%20Primeira%20tatuagem%3A%20sim%2Fn%C3%A3o%0A%0AObrigado!" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.1-.5-.3z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7 1 3.7 1.5 5.7 1.5h.1C18.6 23.9 24 18.5 24 12S18.6 0 12 0zm0 21.9h-.1c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.7 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 9.9-10 9.9z"/></svg>
+          Marcar consulta
+        </a>
+        <a class="btn outline" href="#portfolio">Ver portfolio →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <div class="head">
+    <div class="left">
+      <span class="eyebrow">— 001 / Portfolio</span>
+      <h2 class="section-title">Trabalho<br>recente.</h2>
+    </div>
+    <div class="right">Black work, fine line, traço minimal. Hover sobre cada peça para ver a cores.</div>
+  </div>
+  <div class="portfolio-grid">
+    <div class="item">
+      <img alt="Fine line botanical" src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=800&q=70" loading="lazy">
+      <span class="meta">Fine line · 8 cm</span>
+    </div>
+    <div class="item">
+      <img alt="Black work geometric" src="https://images.unsplash.com/photo-1542727365-19732a80dcfd?auto=format&fit=crop&w=600&q=70" loading="lazy">
+      <span class="meta">Black work · 12 cm</span>
+    </div>
+    <div class="item">
+      <img alt="Minimal line" src="https://images.unsplash.com/photo-1581281863883-2469417a1668?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <span class="meta">Minimal · 6 cm</span>
+    </div>
+    <div class="item">
+      <img alt="Tattoo session" src="https://images.unsplash.com/photo-1543059509-f8b27e1c4a8a?auto=format&fit=crop&w=500&q=70" loading="lazy">
+      <span class="meta">In session</span>
+    </div>
+    <div class="item">
+      <img alt="Detail work" src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=600&q=70" loading="lazy">
+      <span class="meta">Detalhe · braço</span>
+    </div>
+    <div class="item">
+      <img alt="Forearm piece" src="https://images.unsplash.com/photo-1597393353415-b3730f3719fe?auto=format&fit=crop&w=800&q=70" loading="lazy">
+      <span class="meta">Forearm · 22 cm</span>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <div class="inner">
+    <span class="label">— 002 / Manifesto</span>
+    <blockquote>
+      A pele não é tela. <span class="red">É memória.</span><br>
+      Por isso desenhamos cada peça para a pessoa que a vai carregar — e nunca para o feed do Instagram.
+    </blockquote>
+    <cite>Sparsa Ink, Almada</cite>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— 003 / Processo</span>
+      <h2 class="serif-title">Como <span style="font-family:'Bricolage Grotesque';font-variation-settings:'wght' 700;font-style:normal;color:var(--sangue)">marcar</span>.</h2>
+      <p>Não há walk-in. Trabalhamos por consulta para garantir tempo, desenho próprio e higiene. Em média, 2 a 3 semanas entre a ideia e a sessão.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <div class="title">
+          <h3>Envia a ideia</h3>
+          <div class="label">Via WhatsApp · ~5 min</div>
+        </div>
+        <div class="desc">Manda referências, tamanho aproximado e zona do corpo. Não precisas ter tudo definido — só uma direção.</div>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <div class="title">
+          <h3>Consulta presencial</h3>
+          <div class="label">No estúdio · 30 min · grátis</div>
+        </div>
+        <div class="desc">Vemo-nos no estúdio para discutir a peça, fechar o desenho, calcular o orçamento e a duração. Sem compromisso.</div>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <div class="title">
+          <h3>Sinal e marcação</h3>
+          <div class="label">30 % do orçamento</div>
+        </div>
+        <div class="desc">Confirmas com um sinal de 30 % por MB Way. Marcamos a sessão para 1-3 semanas depois.</div>
+      </div>
+      <div class="step">
+        <div class="num">04</div>
+        <div class="title">
+          <h3>Dia da tatuagem</h3>
+          <div class="label">2 a 6 horas, conforme o tamanho</div>
+        </div>
+        <div class="desc">Comes bem antes, hidratas, dormes. Trazes documento de identificação. Sessões longas podem dividir-se em dois dias.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="aftercare" id="aftercare">
+  <div class="inner">
+    <div class="col-text">
+      <span class="label">— 004 / Higiene</span>
+      <h2 class="section-title">Cuidados<br>e segurança.</h2>
+      <p class="quote">Material descartável, agulhas individuais, registo sanitário em dia. Aqui não há atalhos.</p>
+    </div>
+    <div class="col-check">
+      <div class="check">
+        <h3>O que garantimos</h3>
+        <ul>
+          <li>Agulhas e cartuchos descartáveis, abertos em frente ao cliente</li>
+          <li>Esterilização em autoclave dos materiais não-descartáveis</li>
+          <li>Tintas com certificação CE e registo de lote</li>
+          <li>Luvas, máscara e barreira em cada sessão</li>
+          <li>Pós-tatuagem com kit de cuidados gratuito</li>
+          <li>Acompanhamento no Instagram durante a cicatrização</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vozes">
+  <div class="head">
+    <span class="eyebrow">— 005 / Vozes</span>
+    <h2 class="serif-title">O que <span style="font-family:'Bricolage Grotesque';font-variation-settings:'wght' 700;font-style:normal;color:var(--sangue)">dizem</span>.</h2>
+  </div>
+  <div class="vozes-grid">
+    <div class="voz">
+      <div class="stars">★ ★ ★ ★ ★</div>
+      <p>O melhor estúdio em que entrei. Atenção ao detalhe absurda, higiene impecável, e o resultado superou as expectativas. Já voltei duas vezes.</p>
+      <cite><a href="https://www.google.com/maps/place/Sparsa+Ink+Tattoo/" target="_blank" rel="noopener">Inês P. — Google ↗</a></cite>
+    </div>
+    <div class="voz">
+      <div class="stars">★ ★ ★ ★ ★</div>
+      <p>Levaram a sério a minha ideia e propuseram melhorias que eu nunca tinha pensado. Demorámos numa segunda consulta e fechámos uma peça incrível.</p>
+      <cite><a href="https://www.google.com/maps/place/Sparsa+Ink+Tattoo/" target="_blank" rel="noopener">Rui M. — Google ↗</a></cite>
+    </div>
+    <div class="voz">
+      <div class="stars">★ ★ ★ ★ ★</div>
+      <p>Primeira tatuagem e foi uma experiência ótima. Explicaram tudo, deixaram-me à vontade, e o resultado é exatamente o que queria.</p>
+      <cite><a href="https://www.google.com/maps/place/Sparsa+Ink+Tattoo/" target="_blank" rel="noopener">Catarina F. — Google ↗</a></cite>
+    </div>
+  </div>
+</section>
+
+<section class="onde" id="onde">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">— 006 / Estúdio</span>
+      <h2 class="section-title">Onde <span style="color:var(--sangue)">tatuamos</span>.</h2>
+    </div>
+    <div class="onde-grid">
+      <div class="onde-card">
+        <div class="label">Morada</div>
+        <div class="val">
+          Rua Garcia de Orta, 26D<br>
+          Loja 45B<br>
+          2800-698 Almada<br><br>
+          <a href="https://www.google.com/maps/place/Sparsa+Ink+Tattoo/" target="_blank" rel="noopener">Google Maps →</a><br>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Sparsa+Ink+Tattoo+Almada" target="_blank" rel="noopener">Indicações →</a>
+        </div>
+      </div>
+      <div class="onde-card">
+        <div class="label">Horário</div>
+        <div class="val">
+          Terça a Sábado<br>
+          11h00 — 20h00<br>
+          <span class="small">Sempre por marcação. Não há walk-in.</span>
+        </div>
+      </div>
+      <div class="onde-card">
+        <div class="label">Contacto</div>
+        <div class="val">
+          <a href="tel:+351925018963">+351 925 018 963</a><br>
+          <a href="https://wa.me/351925018963" target="_blank" rel="noopener">WhatsApp →</a><br>
+          <a href="https://instagram.com/sparsatattoo" target="_blank" rel="noopener">@sparsatattoo →</a>
+        </div>
+      </div>
+    </div>
+    <div class="final">
+      <a class="btn red" href="https://wa.me/351925018963?text=Ol%C3%A1!%20Queria%20marcar%20uma%20consulta%3A%0A%0A-%20Ideia%2Freferencia%3A%20___%0A-%20Tamanho%20aproximado%3A%20___%20cm%0A-%20Zona%20do%20corpo%3A%20___%0A%0AObrigado!" target="_blank" rel="noopener">
+        Pedir consulta →
+      </a>
+      <a class="btn outline" href="https://instagram.com/sparsatattoo" target="_blank" rel="noopener">Ver Instagram →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand-foot"><span class="dot"></span>SPARSA·INK</div>
+  <div class="meta">Almada · Est. 2018</div>
+  <div class="links">
+    <a href="tel:+351925018963">Telefone</a>
+    <a href="https://wa.me/351925018963" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://instagram.com/sparsatattoo" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.google.com/maps/place/Sparsa+Ink+Tattoo/" target="_blank" rel="noopener">Maps</a>
+  </div>
+  <div class="credit">Demo · Site por <a href="https://efeito.digital" target="_blank" rel="noopener">Efeito Digital</a></div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351925018963?text=Ol%C3%A1!%20Queria%20marcar%20uma%20consulta." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.1-.5-.3z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7 1 3.7 1.5 5.7 1.5h.1C18.6 23.9 24 18.5 24 12S18.6 0 12 0zm0 21.9h-.1c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.7 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 9.9-10 9.9z"/></svg>
+</a>
+
+</body>
+</html>
